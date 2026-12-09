@@ -1,0 +1,4 @@
+# PyOSINT uses only the Python standard library (3.9+). Nothing to install.
+#
+# Optional, if you want to add stronger phone-number parsing to a future
+# module: pip install phonenumbers
