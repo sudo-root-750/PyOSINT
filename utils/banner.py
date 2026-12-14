@@ -14,5 +14,5 @@ _ART = r"""
 
 def print_banner() -> None:
     print(cyan(_ART))
-    print(grey(f"  Passive OSINT toolkit (domain / ip / dns / username / email)  v{__version__}"))
+    print(grey(f"  Passive OSINT toolkit (domain / ip / dns / username / email / phone / file)  v{__version__}"))
     print(grey("  Use only on targets you own or are authorized to assess.\n"))

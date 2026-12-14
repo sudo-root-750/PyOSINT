@@ -1,4 +1,7 @@
 # PyOSINT uses only the Python standard library (3.9+). Nothing to install.
 #
-# Optional, if you want to add stronger phone-number parsing to a future
-# module: pip install phonenumbers
+# Optional: modules/phone.py automatically uses Google's libphonenumber if
+# it's installed, for far more accurate worldwide validation/carrier/
+# timezone data (the built-in fallback covers Iran in detail, and every
+# other country at a basic country+validity level):
+#   pip install phonenumbers
