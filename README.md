@@ -162,12 +162,4 @@ PyOSINT/
     └── helpers.py
 ```
 
----
-
-## 📜 License
-
-Add your preferred license here before distributing this project.
-
----
-
 <p align="center"><sub>Built for authorized security research and digital-footprint awareness only.</sub></p>
